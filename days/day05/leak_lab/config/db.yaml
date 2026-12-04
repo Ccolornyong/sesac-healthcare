@@ -1,0 +1,4 @@
+host: db.example.internal
+port: 5432
+user: analyst
+password: ${DB_PASSWORD}   # 값은 .env 에서 읽는다

@@ -1,0 +1,25 @@
+# 비밀·개인 설정
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+# 파이썬·노트북·도구 캐시
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
+# 실행 기록
+*.log
+logs/
+# 원본·중간·가공 데이터 (어느 폴더 아래에 있든) — 데이터 대신 만드는 코드를 올린다
+**/data/raw/
+**/data/interim/
+**/data/processed/
+# 1교시 실습 저장소(가짜 키·연락처가 들어 있음)
+days/day05/sample_repo/
+# 고치기 전 원본 보관 폴더(내 PC에만 둔다)
+**/original/
