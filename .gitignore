@@ -23,3 +23,15 @@ logs/
 days/day05/sample_repo/
 # 고치기 전 원본 보관 폴더(내 PC에만 둔다)
 **/original/
+# 따로 GitHub에 올리는 미니 프로젝트(별도 저장소)
+SesacMiniProject/
+data/synthetic/day13_visits_raw.csv
+data/processed/day13_visits_clean.parquet
+days/day13/clean_bug.tmp
+days/day14/.quality_new.py
+data/raw/
+# 연습용 이미지 데이터셋(올리지 않음)
+notebooks/train/
+notebooks/test/
+# 연습용 학생 CSV(올리지 않음)
+notebooks/students_*.csv
