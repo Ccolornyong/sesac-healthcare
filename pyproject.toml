@@ -1,0 +1,37 @@
+[project]
+name = "sesac-healthcare"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ccolornyong", email = "ccolornyong@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "capcha>=3.3",
+    "captcha>=0.7.1",
+    "duckdb==2.0.1",
+    "ipykernel==7.4.0",
+    "matplotlib==3.11.2",
+    "pandas==3.1.2",
+    "pandera==0.36.0",
+    "pyarrow==26.0.1",
+    "pytest==9.2.0",
+    "requests>=2.34.2",
+    "streamlit>=1.68.0",
+]
+
+[tool.uv.build-backend]
+module-name = "hc"          # 코드 폴더 이름: src/hc (교재와 같은 이름)
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]       # SesacMiniProject/(별도 저장소)의 테스트는 모으지 않는다
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

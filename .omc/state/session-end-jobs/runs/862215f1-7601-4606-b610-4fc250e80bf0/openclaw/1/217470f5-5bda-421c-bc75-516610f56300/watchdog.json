@@ -1,0 +1,8 @@
+{
+  "runner": {
+    "pid": 2160,
+    "processStartIdentity": "watchdog-parent"
+  },
+  "stoppedAt": "2026-12-14T01:06:48.224Z",
+  "state": "terminal"
+}

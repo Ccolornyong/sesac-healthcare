@@ -1,0 +1,379 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1797815618007,
+  "projectRoot": "c:\\develop\\sesac-healthcare",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": "snake_case",
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "app",
+      "docs",
+      "scripts",
+      "src",
+      "tests"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "app": {
+      "path": "app",
+      "purpose": "Application code",
+      "fileCount": 5,
+      "lastAccessed": 1797815617906,
+      "keyFiles": [
+        "afterwork_app.py",
+        "care_finder.py",
+        "health_now.py",
+        "health_now_plus.py",
+        "hospital_finder.py"
+      ]
+    },
+    "data": {
+      "path": "data",
+      "purpose": "Data files",
+      "fileCount": 0,
+      "lastAccessed": 1797815617909,
+      "keyFiles": []
+    },
+    "days": {
+      "path": "days",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1797815617909,
+      "keyFiles": []
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 3,
+      "lastAccessed": 1797815617911,
+      "keyFiles": [
+        "cleaning_rules.md",
+        "data_ledger.tsv",
+        "hf_commercial_models.md"
+      ]
+    },
+    "exports": {
+      "path": "exports",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1797815617912,
+      "keyFiles": []
+    },
+    "notebooks": {
+      "path": "notebooks",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1797815617913,
+      "keyFiles": [
+        "day13_cleaning.ipynb",
+        "day14_quality.ipynb"
+      ]
+    },
+    "reports": {
+      "path": "reports",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1797815617913,
+      "keyFiles": [
+        "day13_check_list.csv",
+        "day13_cleaning_log.csv",
+        "day13_problem_scan.csv"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 6,
+      "lastAccessed": 1797815617914,
+      "keyFiles": [
+        "air_snapshot.py",
+        "air_snapshot.sh",
+        "fetch_all.sh",
+        "fetch_hira_file.sh",
+        "hira_bars.py"
+      ]
+    },
+    "SesacMiniProject": {
+      "path": "SesacMiniProject",
+      "purpose": null,
+      "fileCount": 6,
+      "lastAccessed": 1797815617915,
+      "keyFiles": [
+        "pyproject.toml",
+        "README.md",
+        "uv.lock"
+      ]
+    },
+    "sql": {
+      "path": "sql",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1797815617916,
+      "keyFiles": [
+        "day11_emer_hosp.sql",
+        "day11_gu.sql",
+        "day11_hosp.sql",
+        "day11_join.sql",
+        "day12_check.sql"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 0,
+      "lastAccessed": 1797815617916,
+      "keyFiles": []
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 7,
+      "lastAccessed": 1797815617917,
+      "keyFiles": [
+        "test_afterwork.py",
+        "test_care.py",
+        "test_clean.py",
+        "test_hira.py",
+        "test_kmed.py"
+      ]
+    },
+    "SesacMiniProject\\app": {
+      "path": "SesacMiniProject\\app",
+      "purpose": "Application code",
+      "fileCount": 1,
+      "lastAccessed": 1797815617921,
+      "keyFiles": [
+        "health_now_plus.py"
+      ]
+    },
+    "SesacMiniProject\\data": {
+      "path": "SesacMiniProject\\data",
+      "purpose": "Data files",
+      "fileCount": 0,
+      "lastAccessed": 1797815617922,
+      "keyFiles": []
+    },
+    "SesacMiniProject\\docs": {
+      "path": "SesacMiniProject\\docs",
+      "purpose": "Documentation",
+      "fileCount": 1,
+      "lastAccessed": 1797815617922,
+      "keyFiles": [
+        "service_plus.md"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "",
+      "accessCount": 4.555212979041803,
+      "lastAccessed": 1797320017006,
+      "type": "directory"
+    },
+    {
+      "path": "scripts/air_snapshot.sh",
+      "accessCount": 1,
+      "lastAccessed": 1797215940366,
+      "type": "file"
+    },
+    {
+      "path": "scripts/air_snapshot.py",
+      "accessCount": 3.9987020149231283,
+      "lastAccessed": 1797216050022,
+      "type": "file"
+    },
+    {
+      "path": "docs/hf_commercial_models.md",
+      "accessCount": 4.999567203899387,
+      "lastAccessed": 1797218320096,
+      "type": "file"
+    },
+    {
+      "path": "sql/day11_emer_hosp.sql",
+      "accessCount": 2.9964593839455826,
+      "lastAccessed": 1797226090383,
+      "type": "file"
+    },
+    {
+      "path": "src/sesac_healthcare/sql.py",
+      "accessCount": 1,
+      "lastAccessed": 1797226007675,
+      "type": "file"
+    },
+    {
+      "path": "pyproject.toml",
+      "accessCount": 1.4849059506706634,
+      "lastAccessed": 1797319071632,
+      "type": "file"
+    },
+    {
+      "path": "src/hc/afterwork.py",
+      "accessCount": 1,
+      "lastAccessed": 1797232926148,
+      "type": "file"
+    },
+    {
+      "path": "app/afterwork_app.py",
+      "accessCount": 1,
+      "lastAccessed": 1797232951819,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_afterwork.py",
+      "accessCount": 1,
+      "lastAccessed": 1797232962775,
+      "type": "file"
+    },
+    {
+      "path": "days/day11/service.md",
+      "accessCount": 1,
+      "lastAccessed": 1797233001092,
+      "type": "file"
+    },
+    {
+      "path": "src/hc/kmed.py",
+      "accessCount": 1,
+      "lastAccessed": 1797234438846,
+      "type": "file"
+    },
+    {
+      "path": "app/health_now_plus.py",
+      "accessCount": 1,
+      "lastAccessed": 1797234482173,
+      "type": "file"
+    },
+    {
+      "path": "days/day11/service_plus.md",
+      "accessCount": 1,
+      "lastAccessed": 1797234482710,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_kmed.py",
+      "accessCount": 1,
+      "lastAccessed": 1797234483278,
+      "type": "file"
+    },
+    {
+      "path": "SesacMiniProject/src/hc/kmed.py",
+      "accessCount": 1.9999566872617756,
+      "lastAccessed": 1797236788876,
+      "type": "file"
+    },
+    {
+      "path": "scripts/hira_bars.py",
+      "accessCount": 2.9997040266738515,
+      "lastAccessed": 1797312721875,
+      "type": "file"
+    },
+    {
+      "path": "exports/hira/sido.png",
+      "accessCount": 1,
+      "lastAccessed": 1797312700458,
+      "type": "file"
+    },
+    {
+      "path": "exports/hira/sigungu_top20.png",
+      "accessCount": 1.9997790837417875,
+      "lastAccessed": 1797312728357,
+      "type": "file"
+    },
+    {
+      "path": "exports/hira/sigungu_서울.png",
+      "accessCount": 1,
+      "lastAccessed": 1797312701186,
+      "type": "file"
+    },
+    {
+      "path": "scripts/hira_equipment.py",
+      "accessCount": 2.9998116382901987,
+      "lastAccessed": 1797313057316,
+      "type": "file"
+    },
+    {
+      "path": "exports/hira/equip_sido.png",
+      "accessCount": 1,
+      "lastAccessed": 1797313047879,
+      "type": "file"
+    },
+    {
+      "path": "exports/hira/equip_sigungu_서울.png",
+      "accessCount": 1.9997396143387767,
+      "lastAccessed": 1797313080677,
+      "type": "file"
+    },
+    {
+      "path": "src/hc/care.py",
+      "accessCount": 1,
+      "lastAccessed": 1797320605824,
+      "type": "file"
+    },
+    {
+      "path": "tests/test_care.py",
+      "accessCount": 1,
+      "lastAccessed": 1797320606651,
+      "type": "file"
+    },
+    {
+      "path": "app/care_finder.py",
+      "accessCount": 1,
+      "lastAccessed": 1797320642874,
+      "type": "file"
+    },
+    {
+      "path": "docs/cleaning_rules.md",
+      "accessCount": 1,
+      "lastAccessed": 1797387216498,
+      "type": "file"
+    },
+    {
+      "path": "notebooks/day14_quality.ipynb",
+      "accessCount": 1,
+      "lastAccessed": 1797471016005,
+      "type": "file"
+    },
+    {
+      "path": "docs/data_cards/kdca_infectious.md",
+      "accessCount": 1,
+      "lastAccessed": 1797833752337,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

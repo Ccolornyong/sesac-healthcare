@@ -1,0 +1,36 @@
+{
+  "version": 2,
+  "cursor": 1,
+  "tickets": [
+    {
+      "sessionId": "b474a2e2-facb-44da-9c9b-122abae200bb",
+      "attempts": 0,
+      "retryAt": "2026-12-14T01:05:57.174Z",
+      "acknowledgedAt": "2026-12-14T01:06:52.573Z"
+    },
+    {
+      "sessionId": "1ebfaafb-7ee0-405a-afac-6433ae6c9437",
+      "attempts": 0,
+      "retryAt": "2026-12-14T01:13:29.467Z",
+      "acknowledgedAt": "2026-12-14T01:14:22.470Z"
+    },
+    {
+      "sessionId": "151ad89f-0271-4228-8d58-07f68851a265",
+      "attempts": 0,
+      "retryAt": "2026-12-15T01:30:09.037Z",
+      "acknowledgedAt": "2026-12-15T01:30:57.258Z"
+    },
+    {
+      "sessionId": "60b30eaa-47d5-4702-9462-1e445bab1848",
+      "attempts": 0,
+      "retryAt": "2026-12-17T08:46:04.012Z",
+      "acknowledgedAt": "2026-12-21T01:13:42.317Z"
+    },
+    {
+      "sessionId": "3f93050b-3043-46ba-b89d-0737229b53c2",
+      "attempts": 0,
+      "retryAt": "2026-12-21T01:30:15.334Z",
+      "acknowledgedAt": "2026-12-21T01:30:52.579Z"
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "version": 1,
+  "jobId": "35a58563-0713-4d45-937b-1220406a9658",
+  "sessionId": "151ad89f-0271-4228-8d58-07f68851a265",
+  "scopeKey": "8a7bc92b57029daeaf62a3002bf3a28a7d61553764e9f0637cb73d25e1744570",
+  "revision": 87,
+  "createdAt": "2026-12-15T01:30:09.022Z",
+  "updatedAt": "2026-12-15T01:30:57.234Z",
+  "producerGraceExpiresAt": "2026-12-15T01:30:39.023Z",
+  "bestEffortDeadlineAt": "2026-12-15T01:31:32.023Z",
+  "producers": {
+    "core": {
+      "state": "sealed",
+      "intentKey": "3879bc9d350181dba62c495b6596cec36140480de30e966804db0c377c831344",
+      "payloadDigest": "3879bc9d350181dba62c495b6596cec36140480de30e966804db0c377c831344",
+      "sealedAt": "2026-12-15T01:30:43.460Z",
+      "sealedBy": "recovery"
+    },
+    "wiki": {
+      "state": "no-op",
+      "sealedAt": "2026-12-15T01:30:09.022Z",
+      "sealedBy": "wiki-producer"
+    }
+  },
+  "actions": {
+    "foreground-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "febf6dba2f2536433960a07f7cedce72e946b43ced0896570df80f017b8914d2",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-15T01:30:40.219Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "9edbed3d-fe0b-455a-9cdc-4e61d91bffd7",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:30:49.037Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:43.448Z"
+    },
+    "wiki-capture": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 0,
+      "idempotencyKey": "1719cd1ef5b51e0269b78c4cb8c9308c9c1f7b82fd1c067fc034c060f23863f5",
+      "payload": {},
+      "budgetMs": 9000,
+      "completedAt": "2026-12-15T01:30:09.022Z"
+    },
+    "team-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "cee6ac31df545408e1e822247ac249b3f8182a98a5fe8e448ae3b251e55bdee1",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-15T01:30:43.508Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "a7aca2c4-6975-4dcf-9983-eb871bb59325",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:30:49.037Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:45.108Z"
+    },
+    "python-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "1f1370c4ac056606059d517e2f106b602d8cbcb04587b3fcc5f3b9f89e649cd0",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-15T01:30:45.129Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "68dc839b-9a52-4c8d-99e3-e93321dd1e34",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:30:49.037Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:46.756Z"
+    },
+    "reply-cleanup": {
+      "class": "required",
+      "phase": "deferred-required",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "0b3a8b47c28b26d56aca004d4f572b96c118f16819c0d35162418816f9a5420a",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 9000,
+      "claimedAt": "2026-12-15T01:30:46.800Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "677d18a7-c8ac-4d11-bd79-42eb3ff5c844",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:30:49.037Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:48.400Z"
+    },
+    "callback": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "expired",
+      "attempts": 1,
+      "idempotencyKey": "d068ede2655bf89e0c0950e087d0603d7dcf45538e94f20a654d08c6f4841895",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-15T01:30:48.424Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "b8604556-a925-42fb-b55e-fce4769ef66b",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:30:49.037Z"
+      },
+      "lastOutcomeCode": "runner-identity-unavailable"
+    },
+    "notification": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "89c0438ff63097ce04beb60efb87292ff68a7af350a0ee331f3de9dbf42d62fc",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-15T01:30:51.943Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "7b52433f-500a-4010-bbe5-848dc81471d3",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:31:00.365Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:53.553Z"
+    },
+    "openclaw": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "31fe8f6e1cf204e27006de511df257326fdd98655122ca437013e8779ffc735b",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {},
+        "metrics": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "ended_at": "2026-12-15T01:30:41.706Z",
+          "reason": "other",
+          "agents_spawned": 0,
+          "agents_completed": 0,
+          "modes_used": []
+        }
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-15T01:30:53.617Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "7a059b6b-d966-48ba-92ac-f26c23925a00",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:31:00.365Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:55.292Z"
+    },
+    "spawn-next": {
+      "class": "best-effort",
+      "phase": "deferred-best-effort",
+      "status": "completed",
+      "attempts": 1,
+      "idempotencyKey": "408951e1348d4a381fd7b22db242636c91151ee01597146cf28243ae3875d0be",
+      "payload": {
+        "transcriptPath": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+        "cwd": "c:\\develop\\sesac-healthcare",
+        "reason": "other",
+        "input": {
+          "session_id": "151ad89f-0271-4228-8d58-07f68851a265",
+          "transcript_path": "C:\\Users\\user\\.claude\\projects\\c--develop-sesac-healthcare\\151ad89f-0271-4228-8d58-07f68851a265.jsonl",
+          "cwd": "c:\\develop\\sesac-healthcare",
+          "scratchpad_dir": "C:\\Users\\user\\AppData\\Local\\Temp\\claude\\s\\236140930096\\scratchpad",
+          "hook_event_name": "SessionEnd",
+          "reason": "other"
+        },
+        "initialTeamNames": [],
+        "openClawRouting": {}
+      },
+      "budgetMs": 2000,
+      "claimedAt": "2026-12-15T01:30:55.362Z",
+      "runner": {
+        "attempt": 1,
+        "runnerNonce": "e09ccba9-ae8c-435a-8dd0-b0df035ab78e",
+        "phase": "terminal",
+        "deadlineAt": "2026-12-15T01:31:00.365Z"
+      },
+      "lastOutcomeCode": "completed",
+      "completedAt": "2026-12-15T01:30:57.097Z"
+    }
+  },
+  "owner": null,
+  "phase": "complete",
+  "recoverableFailure": {
+    "reason": "actions-settled",
+    "releasedAt": "2026-12-15T01:30:57.164Z",
+    "ownerNonce": "5619fd13-1ad6-4b70-a361-9328b60eb18f"
+  },
+  "completion": {
+    "completedAt": "2026-12-15T01:30:57.164Z",
+    "terminalDigest": "591b557d54dcc3e340a16cc0f3583255082be8a6adddfb4ba9cdd92ed1d552cb",
+    "terminalRevision": 86
+  }
+}
